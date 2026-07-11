@@ -1,0 +1,3 @@
+{
+  "functions":{"api/search.js":{"runtime":"@vercel/node"}}
+}
